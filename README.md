@@ -22,7 +22,10 @@ This is a learning project and a work in progress.
   - 5V
   - 12V
   - 24V / 48V (suspected)
-
+2 pin on board shows 51vdc
+lights running 24vdc powered from board
+adjustment for voltage control on claw grip strength power is pwm coming from 2 pin adapter it is suspected that voltage is pulled off wire in harness and ground
+suspected that home or limit is on 4 pin connector
 ---
 
 ## Connectors & Wiring
